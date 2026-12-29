@@ -35,6 +35,19 @@ from job_crawler import (
 
 
 class JobLocationTests(unittest.TestCase):
+    def setUp(self):
+        # config.json holds personal search settings, so the tests run on the built-in defaults instead
+        config = job_crawler.DEFAULT_CONFIG
+        pinned = {
+            "USER_CONFIG": config,
+            "TARGET_LOCATION": config["location"],
+            "IS_ISRAEL_TARGET": True,
+            "CANDIDATE_TITLE_REGEX": job_crawler.build_candidate_title_regex(config),
+        }
+        patcher = patch.multiple(job_crawler, **pinned)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def test_run_diagnostics_track_scrape_methods_failures_and_rejections(self):
         diagnostics = new_run_diagnostics(2)
         record_company_scrape(
