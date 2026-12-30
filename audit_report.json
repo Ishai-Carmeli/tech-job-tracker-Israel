@@ -1,27 +1,27 @@
 {
   "last_run": {
-    "timestamp": "2026-12-29T21:09:44.784930+00:00",
+    "timestamp": "2026-12-30T10:09:13.135056+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 294,
-      "failed_scrapes": 64,
+      "successful_scrapes": 292,
+      "failed_scrapes": 66,
       "scrape_methods": {
-        "ats_api": 22,
-        "html": 270,
-        "playwright": 2,
+        "ats_api": 24,
+        "html": 264,
+        "playwright": 4,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 24,
+        "403": 26,
         "Network exception: ConnectionError": 5,
-        "SPA": 7,
+        "SPA": 8,
         "LinkedIn": 6,
-        "429": 12,
+        "429": 8,
         "Network exception: SSLError": 2,
+        "Timeout": 6,
         "HTTP error 247": 1,
         "HTTP error 400": 1,
-        "Timeout": 3,
         "404": 1,
         "HTTP error 491": 1,
         "HTTP error 502": 1
@@ -34,11 +34,11 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 472,
-      "unseen_candidates": 432,
+      "candidate_links_found": 486,
+      "unseen_candidates": 443,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 186,
-      "rejected_location_gate": 88,
+      "rejected_excessive_min_yoe": 190,
+      "rejected_location_gate": 91,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -56,16 +56,16 @@
         "url": "https://connecteam.com/careers/6286161004"
       },
       {
-        "company": "EY ISRAEL",
-        "title": "Learn about AI-empowered career experiences at EY",
-        "page_location": "Select your locationLocal sites / Select your location",
-        "url": "https://www.ey.com/en_gl/careers/ai"
-      },
-      {
         "company": "Fullpath",
         "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
         "page_location": "Location Type (from Google maps) / Country/Region",
         "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+      },
+      {
+        "company": "EY ISRAEL",
+        "title": "Learn about AI-empowered career experiences at EY",
+        "page_location": "Select your locationLocal sites / Select your location",
+        "url": "https://www.ey.com/en_gl/careers/ai"
       },
       {
         "company": "intuit",
@@ -75,12 +75,6 @@
       }
     ],
     "yoe_rejected_sample": [
-      {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
       {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
@@ -104,6 +98,12 @@
         "title": "GenAI Security Researcher",
         "matched_phrase": "5+ years of hands-on",
         "url": "https://alice.io/positions/position-8c_47a"
+      },
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       }
     ],
     "spa_failures_sample": [
@@ -118,18 +118,18 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Haat",
-        "url": "https://careers.haat.delivery/open-positions",
-        "reason": "No job links found after rendering"
-      },
-      {
         "company": "Gavish",
         "url": "https://gavish.com/careers/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Kendago",
-        "url": "https://www.kendago.com/career/",
+        "company": "Haat",
+        "url": "https://careers.haat.delivery/open-positions",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "haifa university",
+        "url": "https://hr.haifa.ac.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/",
         "reason": "No job links found after rendering"
       }
     ],
@@ -139,47 +139,71 @@
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "high lander",
-          "title": "Software Engineer",
-          "url": "https://www.highlander.io/software-engineer",
-          "location": "Tel-Aviv",
-          "experience": "Multi level opening from junior to senior engineers",
-          "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+          "company": "Fetcherr",
+          "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+          "location": "Netanya",
+          "experience": "A minimum of 2 years of commercial experience",
+          "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr"
         },
         {
-          "company": "Mobileye",
-          "title": "NOC Service Analyst (Student Position)",
-          "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-          "location": "Jerusalem, Israel",
-          "experience": "Student Position (Engineering degree student)",
-          "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
+          "company": "intel",
+          "title": "Yield Data Analysis Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+          "location": "Kiryat Gat",
+          "experience": "0-2 years of hands-on experience required",
+          "text_snippet": "Job Details: Job Description: As a Yield Data Analysis Engineer, you will play a crucial role in driving advancements in yield improvement and product reliability. Your day-to-day responsibilities will involve conducting comprehensive yield and failure analysis to identify root causes and develop innovative solutions to enhance manufacturing processes. Using statistical tools and advanced analytical techniques, you will contribute to improving wafer-level yields for products in development and high-volume manufacturing phases, ensuring operational excellence and efficiency. Key Responsibilitie"
         },
         {
           "company": "Logica-it",
-          "title": "מפתח/ת DevOps",
-          "url": "https://logica-it.com/jobs/22400/",
-          "location": "Jerusalem / Israel",
-          "experience": "At least 2 years of experience required (fits 0-2 YOE range)",
-          "text_snippet": "דרוש/ה מפתח/ת DEVOPS\nהזדמנות להצטרף לצוות תשתיות בארגון Enterprise גדול ומורכב בתפקיד DevOps מעשי, הכולל תפעול, תחזוקה, שדרוג ותמיכה בתשתיות Integration, Application Delivery ו-API Management בסביבות Production קריטיות.\nמה בתפקיד?\nתפעול ותחזוקת IBM API Connect, IBM DataPower, Citrix NetScaler ו-F5\nטיפול בתקלות מורכבות, ניתוח תעבורה ולוגים וביצוע שינויים והגדרות\nעבודה משותפת עם צוותי פיתוח, תשתיות, תקשורת, אבטחת מידע וענן\nהגדרה ותחזוקה של API Gateways, Load Balancing, SSL/TLS ו-Certificates\nדרישות חובה\n2 שנות ניסיון לפחות ב-DevOps בענן ציבורי\nניסיון מעשי ב-Citrix NetScaler, IBM DataPower, IBM A"
+          "title": "Data Engineer",
+          "url": "https://logica-it.com/jobs/22404/",
+          "location": "תל אביב - יפו",
+          "experience": "Requires over 2 years of experience in Python and Big Data (fits the <= 2 minimum threshold)",
+          "text_snippet": "הזדמנות להצטרף לצוות טכנולוגי בתחום ניהול הסיכונים ולפתח פתרונות Data מתקדמים.\nהתפקיד מתמקד בפיתוח תהליכי שינוע נתונים מקצה לקצה בסביבת Data Lake.\nמה בתפקיד?\nפיתוח Data Pipelines בסביבת Data Lake מקצה לקצה\nפיתוח תהליכי שינוע נתונים בעולמות רלציוניים\nפיתוח סקריפטים ב-Python, בדגש על PySpark\nפיתוח ותחקור נתונים באמצעות SQL\nביצוע בדיקות Unit ו-Integration\nעבודה בתהליכי CI/CD ובסביבת Control-M\nדרישות חובה\nמעל שנתיים ניסיון ב-Python\nמעל שנתיים ניסיון ב-Big Data, בדגש על Spark/PySpark\nיכולת כתיבת שאילתות SQL מורכבות\nניסיון עם עולמות DWH, Data Lake ותהליכי ETL/ELT\nניסיון בעבודה בתהליכי CI/CD\nאחריות, "
         },
         {
-          "company": "Voyantis",
-          "title": "Data Operations Student - Nights & Weekend shifts Tel Aviv, Israel Apply Now",
-          "url": "https://www.comeet.com/jobs/voyantis/86.00B/data-operations-student---nights--weekend-shifts/15.C61",
-          "location": "Tel Aviv",
-          "experience": "Student position (Entry-level)",
-          "text_snippet": "Data Operations Student - Nights & Weekend shifts at Voyantis\nVoyantis\nAll Jobs\nData Operations Student - Nights & Weekend shifts\nData\nTel Aviv, Israel\nEntry-level\nFull-time\nDescription\nWe are looking for a talented\nData Operations student\nto join our Data team!\nIn this role, you will play a vital role in monitoring system performance and ensuring smooth operations. You will be responsible for flagging and solving incidents, prioritizing issues, and collaborating with R&D, Delivery, and Customer Partner teams\nThe role includes, 2-3 shifts a week, including nights shifts & weekends.\nAbout Us\nVo"
+          "company": "Logica-it",
+          "title": "מפתח/ת אוטומציה",
+          "url": "https://logica-it.com/jobs/22335/",
+          "location": "לוד",
+          "experience": "Requires over 2 years of software testing experience (fits the <= 2 minimum threshold)",
+          "text_snippet": "הזדמנות להשתלב בפרויקט טכנולוגי משמעותי הכולל עבודה על מערכות מידע ארגוניות מורכבות, פיתוח אוטומציה ושילוב כלי AI מתקדמים בתהליכי הבדיקות.\nמיקום: קריית שדה התעופה | משרה מלאה\nדרישות התפקיד:\n- מעל שנתיים ניסיון בבדיקות תוכנה במערכות מידע ארגוניות מורכבות.\n- ניסיון מעשי בפיתוח אוטומציה באמצעות Selenium, Playwright או כלי מקביל.\n- יכולת כתיבת קוד לפיתוח ותחזוקת בדיקות אוטומטיות.\n- ניסיון בבדיקות API באמצעות Postman או כלי מקביל.\n- ידע ב-SQL ובבדיקות תקינות נתונים.\n- ניסיון בבדיקות E2E, רגרסיה ואינטגרציה.\n- ניסיון בעבודה עם כלי AI.\n- עבודה במתודולוגיית Agile.\n- השכלה או הכשרה טכנולוגית רלוונטית.\nי"
+        },
+        {
+          "company": "Logica-it",
+          "title": "מפתח/ת בדיקות אוטומציה",
+          "url": "https://logica-it.com/jobs/22148270/",
+          "location": "תל אביב - יפו / פתח תקווה",
+          "experience": "Requires at least 2 years of automation testing experience (fits the <= 2 minimum threshold)",
+          "text_snippet": "דרוש/ה מפתח בדיקות אוטומציה\nהזדמנות להצטרף לתפקיד מפתח/ת בדיקות אוטומציה, המתמקד בתכנון, פיתוח והרצת בדיקות אוטומטיות לשיפור איכות, יציבות ויעילות המערכות.\nמה בתפקיד?\nתכנון, פיתוח והרצת בדיקות אוטומציה על בסיס תרחישי בדיקה ידניים\nפיתוח ותחזוקת סקריפטים אוטומטיים בהתאם לשינויים במערכת ובדרישות\nניתוח תוצאות בדיקות, זיהוי כשלים ודיווח על באגים\nזיהוי תהליכים המתאימים לאוטומציה וצמצום התלות בבדיקות ידניות\nשילוב בדיקות אוטומטיות בתהליכי CI/CD\nדרישות חובה\nלפחות שנתיים ניסיון בתכנון, פיתוח והרצת בדיקות אוטומציה\nהשכלה או הכשרה מקצועית רלוונטית בתחום המחשבים, התוכנה, מערכות המידע או בדיקות התוכנה\nיכולת "
+        },
+        {
+          "company": "Sygnia",
+          "title": "MXDR Analyst",
+          "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+          "location": "Tel Aviv, Israel",
+          "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+          "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j"
+        },
+        {
+          "company": "Guesty",
+          "title": "Product Data Scientist - Product Builder Israel",
+          "url": "https://www.guesty.com/careers-open-positions/co/israel/08.774/data-scientist-product-builder/",
+          "location": "Israel",
+          "experience": "No minimum years of experience stated for this data science role",
+          "text_snippet": "About Guesty\nGuesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across "
+        },
+        {
+          "company": "Guesty",
+          "title": "Engineering DevSecOps Engineer Israel",
+          "url": "https://www.guesty.com/careers-open-positions/co/israel/08.773/devsecops-engineer/",
+          "location": "Israel",
+          "experience": "No minimum years of experience stated for this DevOps/DevSecOps role",
+          "text_snippet": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo,\nBooking.com\n, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across 16 countries"
         }
       ],
       "rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
-        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -211,6 +235,14 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "apple",
@@ -253,13 +285,13 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of"
         }
       ],
-      "final_approved_count": 4
+      "final_approved_count": 8
     },
     "demoted_false_positives": [],
     "conclusions": "",
     "recommendations": [],
     "audit_status": "error",
-    "audit_error": "JSONDecodeError: Expecting ',' delimiter: line 40 column 240 (char 1691)"
+    "audit_error": "RuntimeError: Gemini API unavailable after maximum retries."
   },
   "runs": [
     {
@@ -954,6 +986,300 @@
       "recommendations": [],
       "audit_status": "error",
       "audit_error": "JSONDecodeError: Expecting ',' delimiter: line 40 column 240 (char 1691)"
+    },
+    {
+      "timestamp": "2026-12-30T10:09:13.135056+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 292,
+        "failed_scrapes": 66,
+        "scrape_methods": {
+          "ats_api": 24,
+          "html": 264,
+          "playwright": 4,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 26,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "LinkedIn": 6,
+          "429": 8,
+          "Network exception: SSLError": 2,
+          "Timeout": 6,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "404": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 486,
+        "unseen_candidates": 443,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 190,
+        "rejected_location_gate": 91,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Digital Construction Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "Connecteam",
+          "title": "Business Operations Specialist",
+          "page_location": "New Jersey, USA",
+          "url": "https://connecteam.com/careers/6286161004"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "haifa university",
+          "url": "https://hr.haifa.ac.il/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 20,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Fetcherr",
+            "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+            "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+            "location": "Netanya",
+            "experience": "A minimum of 2 years of commercial experience",
+            "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr"
+          },
+          {
+            "company": "intel",
+            "title": "Yield Data Analysis Engineer",
+            "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+            "location": "Kiryat Gat",
+            "experience": "0-2 years of hands-on experience required",
+            "text_snippet": "Job Details: Job Description: As a Yield Data Analysis Engineer, you will play a crucial role in driving advancements in yield improvement and product reliability. Your day-to-day responsibilities will involve conducting comprehensive yield and failure analysis to identify root causes and develop innovative solutions to enhance manufacturing processes. Using statistical tools and advanced analytical techniques, you will contribute to improving wafer-level yields for products in development and high-volume manufacturing phases, ensuring operational excellence and efficiency. Key Responsibilitie"
+          },
+          {
+            "company": "Logica-it",
+            "title": "Data Engineer",
+            "url": "https://logica-it.com/jobs/22404/",
+            "location": "תל אביב - יפו",
+            "experience": "Requires over 2 years of experience in Python and Big Data (fits the <= 2 minimum threshold)",
+            "text_snippet": "הזדמנות להצטרף לצוות טכנולוגי בתחום ניהול הסיכונים ולפתח פתרונות Data מתקדמים.\nהתפקיד מתמקד בפיתוח תהליכי שינוע נתונים מקצה לקצה בסביבת Data Lake.\nמה בתפקיד?\nפיתוח Data Pipelines בסביבת Data Lake מקצה לקצה\nפיתוח תהליכי שינוע נתונים בעולמות רלציוניים\nפיתוח סקריפטים ב-Python, בדגש על PySpark\nפיתוח ותחקור נתונים באמצעות SQL\nביצוע בדיקות Unit ו-Integration\nעבודה בתהליכי CI/CD ובסביבת Control-M\nדרישות חובה\nמעל שנתיים ניסיון ב-Python\nמעל שנתיים ניסיון ב-Big Data, בדגש על Spark/PySpark\nיכולת כתיבת שאילתות SQL מורכבות\nניסיון עם עולמות DWH, Data Lake ותהליכי ETL/ELT\nניסיון בעבודה בתהליכי CI/CD\nאחריות, "
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת אוטומציה",
+            "url": "https://logica-it.com/jobs/22335/",
+            "location": "לוד",
+            "experience": "Requires over 2 years of software testing experience (fits the <= 2 minimum threshold)",
+            "text_snippet": "הזדמנות להשתלב בפרויקט טכנולוגי משמעותי הכולל עבודה על מערכות מידע ארגוניות מורכבות, פיתוח אוטומציה ושילוב כלי AI מתקדמים בתהליכי הבדיקות.\nמיקום: קריית שדה התעופה | משרה מלאה\nדרישות התפקיד:\n- מעל שנתיים ניסיון בבדיקות תוכנה במערכות מידע ארגוניות מורכבות.\n- ניסיון מעשי בפיתוח אוטומציה באמצעות Selenium, Playwright או כלי מקביל.\n- יכולת כתיבת קוד לפיתוח ותחזוקת בדיקות אוטומטיות.\n- ניסיון בבדיקות API באמצעות Postman או כלי מקביל.\n- ידע ב-SQL ובבדיקות תקינות נתונים.\n- ניסיון בבדיקות E2E, רגרסיה ואינטגרציה.\n- ניסיון בעבודה עם כלי AI.\n- עבודה במתודולוגיית Agile.\n- השכלה או הכשרה טכנולוגית רלוונטית.\nי"
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת בדיקות אוטומציה",
+            "url": "https://logica-it.com/jobs/22148270/",
+            "location": "תל אביב - יפו / פתח תקווה",
+            "experience": "Requires at least 2 years of automation testing experience (fits the <= 2 minimum threshold)",
+            "text_snippet": "דרוש/ה מפתח בדיקות אוטומציה\nהזדמנות להצטרף לתפקיד מפתח/ת בדיקות אוטומציה, המתמקד בתכנון, פיתוח והרצת בדיקות אוטומטיות לשיפור איכות, יציבות ויעילות המערכות.\nמה בתפקיד?\nתכנון, פיתוח והרצת בדיקות אוטומציה על בסיס תרחישי בדיקה ידניים\nפיתוח ותחזוקת סקריפטים אוטומטיים בהתאם לשינויים במערכת ובדרישות\nניתוח תוצאות בדיקות, זיהוי כשלים ודיווח על באגים\nזיהוי תהליכים המתאימים לאוטומציה וצמצום התלות בבדיקות ידניות\nשילוב בדיקות אוטומטיות בתהליכי CI/CD\nדרישות חובה\nלפחות שנתיים ניסיון בתכנון, פיתוח והרצת בדיקות אוטומציה\nהשכלה או הכשרה מקצועית רלוונטית בתחום המחשבים, התוכנה, מערכות המידע או בדיקות התוכנה\nיכולת "
+          },
+          {
+            "company": "Sygnia",
+            "title": "MXDR Analyst",
+            "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+            "location": "Tel Aviv, Israel",
+            "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+            "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j"
+          },
+          {
+            "company": "Guesty",
+            "title": "Product Data Scientist - Product Builder Israel",
+            "url": "https://www.guesty.com/careers-open-positions/co/israel/08.774/data-scientist-product-builder/",
+            "location": "Israel",
+            "experience": "No minimum years of experience stated for this data science role",
+            "text_snippet": "About Guesty\nGuesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across "
+          },
+          {
+            "company": "Guesty",
+            "title": "Engineering DevSecOps Engineer Israel",
+            "url": "https://www.guesty.com/careers-open-positions/co/israel/08.773/devsecops-engineer/",
+            "location": "Israel",
+            "experience": "No minimum years of experience stated for this DevOps/DevSecOps role",
+            "text_snippet": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo,\nBooking.com\n, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across 16 countries"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "CAD Software Developer Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 7+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 8
+      },
+      "demoted_false_positives": [],
+      "conclusions": "",
+      "recommendations": [],
+      "audit_status": "error",
+      "audit_error": "RuntimeError: Gemini API unavailable after maximum retries."
     }
   ]
 }

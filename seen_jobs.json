@@ -1148,5 +1148,85 @@
     "url": "https://www.comeet.com/jobs/voyantis/86.00B/data-operations-student---nights--weekend-shifts/15.C61",
     "experience": "Student position (Entry-level)",
     "discovered_at": "2026-12-29T21:09:06.880587+00:00"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Netanya",
+    "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+    "experience": "A minimum of 2 years of commercial experience",
+    "discovered_at": "2026-12-30T10:05:51.206093+00:00"
+  },
+  {
+    "company": "intel",
+    "title": "Yield Data Analysis Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Kiryat Gat",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+    "experience": "0-2 years of hands-on experience required",
+    "discovered_at": "2026-12-30T10:07:26.749814+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו",
+    "url": "https://logica-it.com/jobs/22404/",
+    "experience": "Requires over 2 years of experience in Python and Big Data (fits the <= 2 minimum threshold)",
+    "discovered_at": "2026-12-30T10:07:41.397360+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "לוד",
+    "url": "https://logica-it.com/jobs/22335/",
+    "experience": "Requires over 2 years of software testing experience (fits the <= 2 minimum threshold)",
+    "discovered_at": "2026-12-30T10:07:41.397381+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "מפתח/ת בדיקות אוטומציה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "תל אביב - יפו / פתח תקווה",
+    "url": "https://logica-it.com/jobs/22148270/",
+    "experience": "Requires at least 2 years of automation testing experience (fits the <= 2 minimum threshold)",
+    "discovered_at": "2026-12-30T10:07:41.397394+00:00"
+  },
+  {
+    "company": "Sygnia",
+    "title": "MXDR Analyst",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv, Israel",
+    "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+    "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+    "discovered_at": "2026-12-30T10:08:02.962981+00:00"
+  },
+  {
+    "company": "Guesty",
+    "title": "Product Data Scientist - Product Builder Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/08.774/data-scientist-product-builder/",
+    "experience": "No minimum years of experience stated for this data science role",
+    "discovered_at": "2026-12-30T10:08:17.782826+00:00"
+  },
+  {
+    "company": "Guesty",
+    "title": "Engineering DevSecOps Engineer Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.guesty.com/careers-open-positions/co/israel/08.773/devsecops-engineer/",
+    "experience": "No minimum years of experience stated for this DevOps/DevSecOps role",
+    "discovered_at": "2026-12-30T10:08:17.782849+00:00"
   }
 ]
