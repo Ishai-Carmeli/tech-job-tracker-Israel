@@ -1,38 +1,38 @@
 {
   "last_run": {
-    "timestamp": "2026-12-30T23:47:40.781705+00:00",
+    "timestamp": "2026-12-31T14:47:25.429747+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 272,
-      "failed_scrapes": 86,
+      "successful_scrapes": 276,
+      "failed_scrapes": 82,
       "scrape_methods": {
-        "ats_api": 22,
+        "ats_api": 23,
         "html": 248,
-        "playwright": 2,
+        "playwright": 5,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 26,
-        "SPA": 25,
+        "403": 25,
+        "SPA": 26,
         "Network exception: ConnectionError": 5,
         "LinkedIn": 6,
-        "429": 12,
+        "429": 8,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "HTTP error 400": 1,
         "Timeout": 6,
+        "HTTP error 400": 1,
         "HTTP error 491": 1,
         "HTTP error 202": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 412,
-      "unseen_candidates": 362,
+      "candidate_links_found": 437,
+      "unseen_candidates": 387,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 147,
-      "rejected_location_gate": 95,
+      "rejected_excessive_min_yoe": 148,
+      "rejected_location_gate": 116,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -128,25 +128,25 @@
       }
     ],
     "ai": {
-      "batches_sent": 15,
+      "batches_sent": 16,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Logica-it",
-          "title": "מפתח/ת COBOL",
-          "url": "https://logica-it.com/jobs/22148266/",
-          "location": "רמת גן, Israel",
-          "experience": "לפחות שנתיים ניסיון (At least 2 years of experience)",
-          "text_snippet": "דרוש/ה מפתח/ת COBOL\nלארגון פיננסי מוביל דרוש/ה מפתח/ת COBOL למשרה מלאה, לתפקיד הכולל פיתוח, כתיבת אפיונים טכניים ואיתור ופתרון תקלות תוכנה.\nמיקום: רמת גן, עבודה במתכונת היברידית\nמה בתפקיד?\nפיתוח ותחזוקה בשפת COBOL\nכתיבת מסמכי אפיון טכני\nאיתור תקלות תוכנה ופתרונן\nניהול עצמאי של משימות ופרויקטים\nחניכה מקצועית של מפתחים/ות בתחילת דרכם/ן\nדרישות חובה\nלפחות שנתיים ניסיון בתכנות COBOL\nיכולת חקירה ולמידה עצמית\nאחריות, עצמאות ויכולת עבודה בתנאי לחץ\nיתרון משמעותי\nיכולת כתיבה ושליטה ב-SQL\nידע ב-AS400 ובפקודות מערכת\nהיכרות עם עולם הביטוח\nידע בניתוח מערכות\nניסיון בעבודה עם כלי AI"
+          "company": "Fetcherr",
+          "title": "AI Data Engineer Data Science Tel Aviv Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-16_773",
+          "location": "Tel Aviv, Israel",
+          "experience": "A minimum of 2 years of commercial experience building production-level AI data pipelines systems",
+          "text_snippet": "AI Data Engineer - Tel Aviv | Fetcherr\nData Science\nTel Aviv\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is indus"
         },
         {
-          "company": "Materialspace",
-          "title": "Junior AI Product Manager Product Tel Aviv, Israel Entry Level View role",
-          "url": "https://materialspace.io/careers/junior-ai-product-manager",
-          "location": "Tel Aviv",
-          "experience": "Entry level role designed as a first product role, requires 1 previous technical role or technological unit service.",
-          "text_snippet": "Junior AI Product Manager – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nJunior AI Product Manager\nLocation\nTel Aviv, Israel\nDepartment\nProduct\nSeniority\nEntry Level\nJoin our team!\nApply now\nAn entry-level role in product management, working on the latest AI technology.\nAbout Materialspace\nMaterialspace is building the AI operating system for companies that design and build interior spaces. We’re a fast-growing technology startup with over 100 customers across North America, transforming how the indust"
+          "company": "Mobileye",
+          "title": "AI Algorithm Engineer - Vision Localization Group",
+          "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years practical experience",
+          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
         }
       ],
       "rejected_sample": [
@@ -231,58 +231,33 @@
           "reason": "Minimum YOE exceeds 2: 5+ years"
         }
       ],
-      "final_approved_count": 0
+      "final_approved_count": 2
     },
-    "demoted_false_positives": [
-      {
-        "company": "Logica-it",
-        "title": "מפתח/ת COBOL",
-        "url": "https://logica-it.com/jobs/22148266/",
-        "location": "רמת גן, Israel",
-        "experience": "לפחות שנתיים ניסיון (At least 2 years of experience)",
-        "text_snippet": "דרוש/ה מפתח/ת COBOL\nלארגון פיננסי מוביל דרוש/ה מפתח/ת COBOL למשרה מלאה, לתפקיד הכולל פיתוח, כתיבת אפיונים טכניים ואיתור ופתרון תקלות תוכנה.\nמיקום: רמת גן, עבודה במתכונת היברידית\nמה בתפקיד?\nפיתוח ותחזוקה בשפת COBOL\nכתיבת מסמכי אפיון טכני\nאיתור תקלות תוכנה ופתרונן\nניהול עצמאי של משימות ופרויקטים\nחניכה מקצועית של מפתחים/ות בתחילת דרכם/ן\nדרישות חובה\nלפחות שנתיים ניסיון בתכנות COBOL\nיכולת חקירה ולמידה עצמית\nאחריות, עצמאות ויכולת עבודה בתנאי לחץ\nיתרון משמעותי\nיכולת כתיבה ושליטה ב-SQL\nידע ב-AS400 ובפקודות מערכת\nהיכרות עם עולם הביטוח\nידע בניתוח מערכות\nניסיון בעבודה עם כלי AI",
-        "reason": "משרת COBOL אינה מופיעה ברשימת תפקידי היעד המותרים (target_roles).",
-        "failed_checks": [
-          "is_target_role"
-        ]
-      },
-      {
-        "company": "Materialspace",
-        "title": "Junior AI Product Manager Product Tel Aviv, Israel Entry Level View role",
-        "url": "https://materialspace.io/careers/junior-ai-product-manager",
-        "location": "Tel Aviv",
-        "experience": "Entry level role designed as a first product role, requires 1 previous technical role or technological unit service.",
-        "text_snippet": "Junior AI Product Manager – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nJunior AI Product Manager\nLocation\nTel Aviv, Israel\nDepartment\nProduct\nSeniority\nEntry Level\nJoin our team!\nApply now\nAn entry-level role in product management, working on the latest AI technology.\nAbout Materialspace\nMaterialspace is building the AI operating system for companies that design and build interior spaces. We’re a fast-growing technology startup with over 100 customers across North America, transforming how the indust",
-        "reason": "תפקיד Product Management אינו נכלל ברשימת תפקידי הפיתוח/טכנולוגיה המוגדרים ב-target_roles.",
-        "failed_checks": [
-          "is_target_role"
-        ]
-      }
-    ],
-    "conclusions": "ריצת הזחילה סובלת מכשלים תפעולעיים משמעותיים: 86 כישלוני סריקה (בעיקר שגיאות 403 ו-SPA) פוגעים בכיסוי המשרות, וכן מודר פילוח שגוי של משרות שאינן תואמות את תפקידי היעד (כגון Product ו-COBOL) שאושרו בטעות על ידי ה-AI.",
+    "demoted_false_positives": [],
+    "conclusions": "ריצת הזחילה מציגה שיעור כישלונות גבוה יחסית בשגיאות 403 ו-SPA (כ-51 כישלונות מתוך 358 חברות), המעיד על אתגרי חסימה ועיבוד בצד הלקוח. כמו כן, מסנני מיקום וניסיון (כגון rejected_location_gate עם 116 משרות ו-rejected_excessive_min_yoe עם 148 משרות) מסננים נפח משמעותית, כאשר חלק מהמשרות שנדחו בגלל מיקום עשויות לדרוש שיפור בפרסינג של שדות המיקום.",
     "recommendations": [
-      "יש לשפר את מנגנון ה-AI Prompts כך שלא יאשר משרות שאינן מופיעות ברשימת ה-target_roles המוגדרת, כפי שקרה במשרות Product ו-COBOL.",
-      "יש לטפל ב-25 שגיאות ה-SPA וב-26 שגיאות ה-403 שנמדדו, באמצעות שילוב כלי רינדור מתקדמים (כגון Playwright) והוספת כותרות HTTP תקפות למניעת חסימות.",
-      "מומלץ להרחיב את בקרת הסינון המוקדמת לפני שליחת משרות לניתוח AI, כדי למנוע עומס על ה-API ולחסוך בעלויות על משרות שאינן עונות על דרישות המיקום או התפקיד."
+      "יש לשפר מנגנוני עקיפת חסימות וטיפול ב-SPA (כגון שילוב Playwright או סבוב פרוקסי חכם) לאור 26 כישלונות SPA ו-25 שגיאות 403 שנצפו.",
+      "מומלץ לעדכן את מודול הניתוח הגאוגרפי (location_gate) כדי לטפל נכון במחרוזות מיקום מורכבות, כפי שנראה בדגימות של Intuit ו-Fullpath שנדחו בגלל מבנה מיקום לא תקני.",
+      "יש לבצע בדיקה מדגמית למשרות שנדחו בע개ת ניסיון (yoe_rejected_sample) כדי לוודא שזיהוי שנות הניסיון מדויק ואינו פוסל משרות מתאימות עקב ניסוחים משתנים."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": false,
+        "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": false,
-        "reason": "משרת COBOL אינה מופיעה ברשימת תפקידי היעד המותרים (target_roles)."
+        "approved": true,
+        "reason": "The role is AI Data Engineer matching target roles, specifies a minimum of 2 years which satisfies max_yoe=2, and is located in Tel Aviv, Israel."
       },
       {
         "job_index": 2,
         "is_single_specific_job": true,
-        "is_target_role": false,
+        "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": false,
-        "reason": "תפקיד Product Management אינו נכלל ברשימת תפקידי הפיתוח/טכנולוגיה המוגדרים ב-target_roles."
+        "approved": true,
+        "reason": "The role is AI Algorithm Engineer matching target roles, specifies 2+ years of experience which satisfies max_yoe=2, and is located in Ramat Gan, Israel."
       }
     ],
     "audit_status": "completed"
@@ -1559,6 +1534,269 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "תפקיד Product Management אינו נכלל ברשימת תפקידי הפיתוח/טכנולוגיה המוגדרים ב-target_roles."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-31T14:47:25.429747+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 276,
+        "failed_scrapes": 82,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 248,
+          "playwright": 5,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 25,
+          "SPA": 26,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 8,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 6,
+          "HTTP error 400": 1,
+          "HTTP error 491": 1,
+          "HTTP error 202": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 437,
+        "unseen_candidates": 387,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 148,
+        "rejected_location_gate": 116,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Digital Construction Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "Connecteam",
+          "title": "Business Operations Specialist",
+          "page_location": "New Jersey, USA",
+          "url": "https://connecteam.com/careers/6286161004"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "apple",
+          "title": "CAD Software Developer Engineer",
+          "matched_phrase": "7+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Amarel",
+          "url": "https://www.amarel.net/careers1/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Bringup",
+          "url": "https://bringup.io/come-work-with-us/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Cato Networks",
+          "url": "https://www.catonetworks.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "co-impact",
+          "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 16,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Fetcherr",
+            "title": "AI Data Engineer Data Science Tel Aviv Full-time Apply Now",
+            "url": "https://www.fetcherr.io/careers/position-16_773",
+            "location": "Tel Aviv, Israel",
+            "experience": "A minimum of 2 years of commercial experience building production-level AI data pipelines systems",
+            "text_snippet": "AI Data Engineer - Tel Aviv | Fetcherr\nData Science\nTel Aviv\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is indus"
+          },
+          {
+            "company": "Mobileye",
+            "title": "AI Algorithm Engineer - Vision Localization Group",
+            "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+            "location": "Ramat Gan, Israel",
+            "experience": "2+ years practical experience",
+            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "CAD Software Developer Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 7+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "Buildots",
+            "title": "*DevOps Engineer Full-time Tel-Aviv Read more",
+            "url": "https://buildots.com/careers/DA.964/",
+            "location": "Tel-Aviv, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          }
+        ],
+        "final_approved_count": 2
+      },
+      "demoted_false_positives": [],
+      "conclusions": "ריצת הזחילה מציגה שיעור כישלונות גבוה יחסית בשגיאות 403 ו-SPA (כ-51 כישלונות מתוך 358 חברות), המעיד על אתגרי חסימה ועיבוד בצד הלקוח. כמו כן, מסנני מיקום וניסיון (כגון rejected_location_gate עם 116 משרות ו-rejected_excessive_min_yoe עם 148 משרות) מסננים נפח משמעותית, כאשר חלק מהמשרות שנדחו בגלל מיקום עשויות לדרוש שיפור בפרסינג של שדות המיקום.",
+      "recommendations": [
+        "יש לשפר מנגנוני עקיפת חסימות וטיפול ב-SPA (כגון שילוב Playwright או סבוב פרוקסי חכם) לאור 26 כישלונות SPA ו-25 שגיאות 403 שנצפו.",
+        "מומלץ לעדכן את מודול הניתוח הגאוגרפי (location_gate) כדי לטפל נכון במחרוזות מיקום מורכבות, כפי שנראה בדגימות של Intuit ו-Fullpath שנדחו בגלל מבנה מיקום לא תקני.",
+        "יש לבצע בדיקה מדגמית למשרות שנדחו בע개ת ניסיון (yoe_rejected_sample) כדי לוודא שזיהוי שנות הניסיון מדויק ואינו פוסל משרות מתאימות עקב ניסוחים משתנים."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "The role is AI Data Engineer matching target roles, specifies a minimum of 2 years which satisfies max_yoe=2, and is located in Tel Aviv, Israel."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "The role is AI Algorithm Engineer matching target roles, specifies 2+ years of experience which satisfies max_yoe=2, and is located in Ramat Gan, Israel."
         }
       ],
       "audit_status": "completed"
